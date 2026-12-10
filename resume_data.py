@@ -49,7 +49,7 @@ SKILL_GROUPS = [
             "NoSQL",
             "Redis",
             "Apache Spark",
-            "Apache Airflow"
+            "Apache Airflow",
             "Data Modeling & Schema Design",
             "Query Optimization",
         ],
