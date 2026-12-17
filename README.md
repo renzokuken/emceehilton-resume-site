@@ -9,7 +9,7 @@ A fast, minimalist personal resume and splash website built with **Flask**, **Ji
 - **Static Generation with Python & Flask:** Standard Flask routing and Jinja2 templating, frozen into pure static files inside `build/`. Zero JavaScript framework overhead, sub-50ms page load times, 100/100 Lighthouse performance.
 - **Structured Resume Data (`resume_data.py`):** Career history, technical skills matrix, education, and links are separated into a clean Python data structure. Update your resume anytime without writing HTML.
 - **Official Resume PDF Included:** Bundled in `static/Mike_Hilton_Resume.pdf` with direct download buttons in the header and hero section.
-- **Print / PDF Optimized:** Includes a custom `@media print` stylesheet. Pressing `Cmd + P` (or clicking the **Print / PDF** button) formats the page cleanly for printing or saving to PDF without navigation bars or shadows.
+- **Print / PDF Optimized:** Includes a custom `@media print` stylesheet. Pressing `Cmd + P` formats the page cleanly for printing or saving to PDF without navigation bars or shadows.
 - **Dark & Light Mode:** System-aware theme toggle that remembers user preferences via `localStorage`.
 - **Zero Maintenance:** Free static hosting via GitHub Pages with automated HTTPS and custom domain configuration.
 
